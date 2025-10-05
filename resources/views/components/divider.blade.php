@@ -1,0 +1,1 @@
+<div class="xl:max-w-[1100px] lg:max-w-[989px] md:max-w-[768px] sm:max-w-[640px] max-w-[480px]  mx-auto h-[1px] md:my-4 my-2 bg-gray-300"></div>
